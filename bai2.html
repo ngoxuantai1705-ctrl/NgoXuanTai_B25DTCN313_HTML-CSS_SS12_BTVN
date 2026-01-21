@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Course Card</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: #f4f6fb;
+      padding: 40px;
+    }
+
+    .card {
+      width: 360px;
+      background: #fff;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 20px 40px rgba(0,0,0,.1);
+    }
+
+    .card-image {
+      height: 180px;
+      background: linear-gradient(135deg, #5b5cff, #7a5cff);
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .card-image span {
+      font-size: 48px;
+      color: #fff;
+    }
+
+    .badge {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      background: rgba(255,255,255,.25);
+      color: #fff;
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 14px;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #eef0ff;
+      color: #5b5cff;
+      padding: 4px 10px;
+      border-radius: 12px;
+      font-size: 13px;
+      margin-bottom: 10px;
+    }
+
+    .title {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .desc {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 16px;
+      line-height: 1.5;
+    }
+
+    .meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 16px;
+    }
+
+    .rating {
+      color: #f5b400;
+      font-weight: 600;
+    }
+
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid #eee;
+      padding-top: 16px;
+    }
+
+    .price {
+      font-size: 22px;
+      font-weight: 700;
+      color: #5b5cff;
+    }
+
+    .btn {
+      background: #2f7cff;
+      color: #fff;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .btn:hover {
+      background: #1f66e0;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="card-image">
+      <span>&lt;/&gt;</span>
+      <div class="badge">Bán chạy</div>
+    </div>
+
+    <div class="card-content">
+      <div class="tag">Lập trình</div>
+      <div class="title">Lập trình Web Full Stack</div>
+      <div class="desc">
+        Học lập trình web từ cơ bản đến nâng cao với các công nghệ hiện đại nhất
+      </div>
+
+      <div class="meta">
+        <div>⏱ 40 giờ</div>
+        <div>👥 12K+ học viên</div>
+        <div class="rating">⭐ 4.9</div>
+      </div>
+
+      <div class="footer">
+        <div class="price">2.990.000đ</div>
+        <button class="btn">Xem chi tiết</button>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

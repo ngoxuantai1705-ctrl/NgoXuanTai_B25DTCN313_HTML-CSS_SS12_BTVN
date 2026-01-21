@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bài 5</title>
+    <link rel="stylesheet" href="./btvn5.css" />
+  </head>
+  <style>
+    * {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #f7f7f7;
+  padding: 40px;
+}
+
+.faq {
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+}
+
+.tag {
+  background: #eef1ff;
+  color: #5a6cff;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.sub {
+  color: #777;
+  margin-bottom: 30px;
+}
+
+.faq-list {
+  text-align: left;
+}
+
+.faq-item {
+  background: #fff;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+.faq-question {
+  padding: 15px;
+  background: #f2f4ff;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+}
+
+.faq-item.active .faq-question {
+  background: #5a6cff;
+  color: #fff;
+}
+
+.faq-answer {
+  padding: 15px;
+  display: none;
+  color: #555;
+}
+
+.faq-item.active .faq-answer {
+  display: block;
+}
+  </style>
+  <body>
+    <section class="faq">
+      <span class="tag">Câu hỏi thường gặp</span>
+      <h2>Bạn có thắc mắc?</h2>
+      <p class="sub">Chúng tôi sẵn sàng giải đáp mọi thắc mắc của bạn</p>
+
+      <div class="faq-list">
+        <div class="faq-item active">
+          <div class="faq-question">
+            Tôi có thể học trên điện thoại không?
+            <span>▲</span>
+          </div>
+          <div class="faq-answer">
+            Có, nền tảng của chúng tôi hoàn toàn tương thích với mọi thiết bị
+            bao gồm điện thoại, tablet và máy tính. Bạn có thể học mọi lúc, mọi
+            nơi.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            Chứng chỉ có được công nhận không?
+            <span>▼</span>
+          </div>
+          <div class="faq-answer">
+            Chứng chỉ được cấp sau khi hoàn thành khóa học và có giá trị sử dụng
+            trong hồ sơ học tập.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            Tôi có thể hoàn tiền nếu không hài lòng?
+            <span>▼</span>
+          </div>
+          <div class="faq-answer">
+            Bạn có thể yêu cầu hoàn tiền trong thời gian quy định theo chính
+            sách của chúng tôi.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            Làm thế nào để liên hệ với giảng viên?
+            <span>▼</span>
+          </div>
+          <div class="faq-answer">
+            Bạn có thể liên hệ trực tiếp với giảng viên thông qua hệ thống nhắn
+            tin của nền tảng.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            Tôi có thể tải video về để xem offline không?
+            <span>▼</span>
+          </div>
+          <div class="faq-answer">
+            Hiện tại nền tảng chưa hỗ trợ tải video, bạn có thể học online mọi
+            lúc.
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

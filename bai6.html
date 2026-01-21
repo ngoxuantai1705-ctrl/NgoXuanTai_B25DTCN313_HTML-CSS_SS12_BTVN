@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bài 6</title>
+    <link rel="stylesheet" href="./btvn6.css" />
+  </head>
+  <style>
+    * {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+.footer {
+  background: linear-gradient(135deg, #0b132b, #0a2540);
+  color: #ccc;
+  padding: 40px 60px 20px;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 30px;
+}
+
+.footer-col h4,
+.logo {
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.footer-col p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer-col a {
+  display: block;
+  color: #ccc;
+  text-decoration: none;
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.footer-col a:hover {
+  color: #6c7cff;
+}
+
+.social span {
+  display: inline-flex;
+  width: 32px;
+  height: 32px;
+  background: #1c2b4a;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  margin-right: 6px;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  margin-top: 30px;
+  padding-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+/* ===== TABLET ===== */
+@media (max-width: 1024px) {
+  .footer-top {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+  .footer {
+    padding: 30px 20px;
+  }
+
+  .footer-top {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .social {
+    margin-top: 10px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 8px;
+  }
+}
+  </style>
+  <body>
+    <footer class="footer">
+      <div class="footer-top">
+        <div class="footer-col">
+          <h3 class="logo">📘 EduLearn</h3>
+          <p>
+            Nền tảng học trực tuyến hàng đầu, mang đến trải nghiệm học tập tốt
+            nhất cho mọi người.
+          </p>
+          <div class="social">
+            <span>f</span>
+            <span>t</span>
+            <span>i</span>
+            <span>in</span>
+            <span>▶</span>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Khóa học</h4>
+          <a href="#">Lập trình</a>
+          <a href="#">Thiết kế</a>
+          <a href="#">Marketing</a>
+          <a href="#">Kinh doanh</a>
+          <a href="#">Ngoại ngữ</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Về chúng tôi</h4>
+          <a href="#">Giới thiệu</a>
+          <a href="#">Đội ngũ</a>
+          <a href="#">Sự nghiệp</a>
+          <a href="#">Blog</a>
+          <a href="#">Liên hệ</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Hỗ trợ</h4>
+          <a href="#">Trung tâm trợ giúp</a>
+          <a href="#">FAQ</a>
+          <a href="#">Chính sách</a>
+          <a href="#">Điều khoản</a>
+          <a href="#">Bảo mật</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Liên hệ</h4>
+          <p>✉ info@edulearn.vn</p>
+          <p>☎ 1900 1234</p>
+          <p>📍 Hà Nội, Việt Nam</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 EduLearn. Tất cả quyền được bảo lưu.</p>
+        <p>Được thiết kế với ❤️ bởi EduLearn Team</p>
+      </div>
+    </footer>
+  </body>
+</html>
